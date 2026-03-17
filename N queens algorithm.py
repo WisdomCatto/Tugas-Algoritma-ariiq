@@ -40,7 +40,7 @@ def visualize_n_queens(n):
             print("Solution found!")
             print_board()
             time.sleep(1)
-            return True  # stop after first solution
+            return True  # Stop setelah solusi telah ditemukan, tanpa ini hasil akhir akan jadi kosong.
 
         for col in range(n):
             if is_safe(row, col):
